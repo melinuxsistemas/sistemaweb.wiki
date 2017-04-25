@@ -5,17 +5,17 @@ Documentação detalhada sobre a instalação do ambiente de desenvolvimento e s
   Baixei o source do python3.6.1 "python3.6_3.6.1-rc1.orig.tar.xz" e descompactei com o comando : 
   ```tar Jxvf python3.6_3.6.1-rc1.orig.tar.xz``` na minha $HOME.
  
-   executei os passos :
+   executei os passos : \
    $ ```cd Python-3.6.1rc1``` \
    $ ```./configure``` \
    $ ```make``` \
-   $ ```sudo make install``` \
+   $ ```sudo make install``` 
 
    PS : Para compilar o source é necessário que estejam instalados os pacotes 'build-essential e zlib':
 
-        comando : $ ```sudo apt install build-essential, zlib```
+        comando : \ $ ```sudo apt install build-essential, zlib```
    Depois de instalado criei um virtualenv com o comando: "python3 -m venv caminho-da-env", subi a virtualenv
-   com "source caminho-da-env/bin/activate", e ao usar o "pip" para instalar os pacotes que precisava para  meu
+   com : \ $ ```source caminho-da-env/bin/activate ```, \ e ao usar o "pip" para instalar os pacotes que precisava para  meu
    projeto , deu o erro de "falha de certificado SSL/TLS...".
    A Solução foi baixar os pacote ssl, e aproveitei e baixei o xml2 com o comando:
    "$ sudo apt install libssl-dev,libxml2-dev".
