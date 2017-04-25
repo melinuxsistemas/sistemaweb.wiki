@@ -2,8 +2,8 @@ Documentação detalhada sobre a instalação do ambiente de desenvolvimento e s
 
 - ### Falha de Certificado SSL para download e instalação via PIP (Ubuntu Mate 16.10)
 
-  Baixei o source do python3.6.1 "python3.6_3.6.1~rc1.orig.tar.xz" e desconmpactei com o comando 
-  "tar Jxvf python3.6_3.6.1~rc1.orig.tar.xz" na minha $HOME, depois acessei a pasta descompactada: 
+  Baixei o source do python3.6.1 "python3.6_3.6.1-rc1.orig.tar.xz" e descompactei com o comando 
+  "tar Jxvf python3.6_3.6.1-rc1.orig.tar.xz" na minha $HOME, depois acessei a pasta descompactada: 
    executei os passos :
    $ cd Python-3.6.1rc1
    $ ./configure
