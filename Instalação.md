@@ -14,8 +14,11 @@ Documentação detalhada sobre a instalação do ambiente de desenvolvimento e s
    PS : Para compilar o source é necessário que estejam instalados os pacotes 'build-essential e zlib':
 
    $ ```sudo apt install build-essential, zlib``` \
-   Depois de instalado criei um virtualenv com o comando: \ ```python3 -m venv caminho-da-env``` \, subi a virtualenv
-   com : \ $ ```source caminho-da-env/bin/activate ```, \ e ao usar o "pip" para instalar os pacotes que precisava para  meu  projeto , deu o erro de "falha de certificado SSL/TLS...".
+   Depois de instalado criei um virtualenv com o comando: 
+   $```python3 -m venv caminho-da-env``` \
+   $ ```source caminho-da-env/bin/activate ```
+   E ao usar o "pip" para instalar os pacotes que precisava para  meu  projeto , 
+   deu o erro de "falha de certificado SSL/TLS...".
    A Solução foi baixar os pacote ssl, e aproveitei e baixei o xml2 com o comando:
    $ ```sudo apt install libssl-dev,libxml2-dev``` \
    Depois disso, acessei a pasta do source do python : \
