@@ -6,10 +6,10 @@ Documentação detalhada sobre a instalação do ambiente de desenvolvimento e s
   ```tar Jxvf python3.6_3.6.1-rc1.orig.tar.xz``` na minha $HOME.
  
    executei os passos :
-   $ ```cd Python-3.6.1rc1```
-   $ ```./configure```
-   $ ```make```
-   $ ```sudo make install```
+   $ ```cd Python-3.6.1rc1``` \
+   $ ```./configure``` \
+   $ ```make``` \
+   $ ```sudo make install``` \
 
    PS : Para compilar o source é necessário que estejam instalados os pacotes 'build-essential e zlib':
 
