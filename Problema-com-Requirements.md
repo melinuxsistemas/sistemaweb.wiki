@@ -10,4 +10,6 @@ Para resolve-lo pode ser necessário instalar as dependencias rjsmin e rcssmin a
 
 `pip install rcssmin --install-option="--without-c-extensions"`
 
-`pip install django-compressor`
+`pip install django-compressor --upgrade`
+
+Fonte: **https://github.com/django-compressor/django-compressor/issues/807**
