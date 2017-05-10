@@ -1,3 +1,20 @@
+## Executar Testes
+
+### Testes unitários no front-end
+
+Para executar os teste basta abrir a pagina de testes:
+``` Acessar: sistemaweb/test/unit/frontend/run_test.html  ```
+
+*Cobertura de testes ainda está sendo configurado para o front-end.
+
+### Testes unitários no back-end
+Para executar os teste no back-end:
+``` python manage.py test test.unit  ```
+
+Para verificar a cobertura de testes no back (Falta configurar para ignorar arquivos indesejados)
+``` coverage run manage.py test test.unit  ```
+
+
 Os principais testes realizados no sistema são:
 - Testes de Unidade (models, views, forms, urls)
 - Testes de Integração (Validar as unidades em conjunto)
