@@ -1,0 +1,40 @@
+## Política de Segurança para Emails
+
+Mantenha a segurança de sua conta! Observe as seguintes regras para nomes de login, senhas e endereços de email.
+
+### Regras para nomes de login e senhas
+
+    * Seu nome de login deve conter de 4 a 64 caracteres.
+    * Sua senha deve conter no mínimo 8 caracteres (até 32) com pelo menos um número e uma letra.
+    * Evite senhas como data de nascimento e não utilize palavras comuns que constem no dicionário.
+    * Seu nome de usuário e sua senha devem ser diferentes.
+
+### Senhas: complique a sua senha!
+
+    Eis algumas sugestões para que a sua senha seja mais segura:
+
+    * Troque letras por números, por exemplo: `m3nin0d0r10` (meninodorio) ou `1mag1n3s0h` (imaginesó).
+    * Crie uma frase em vez de apenas uma palavra, por exemplo: `MinhaNota100`.
+    * Use uma grafia diferente, como a utilizada em mensagens de texto, como: `aki` em vez de aqui.
+
+### Caracteres que podem ser usados
+
+    Você pode utilizar todos estes caracteres em nomes de login, senhas e endereços de email:
+
+    * Qualquer letra de `a a z`.
+    * Qualquer número de `0 a 9`.
+    * Os seguintes caracteres especiais: `@ (arroba) . (ponto) - (hífen/traço) _ (sublinhado)`.
+    * Senhas podem conter outros caracteres como `!#$%&*()`.
+
+
+### Caracteres que não podem ser usados
+
+    Em nomes de login, senhas e endereços de email, não use:
+
+    * Caracteres ou símbolos não citados acima.
+    * Espaços em Branco.
+    * Caracteres que não existam em inglês (como letras acentuadas)
+
+
+***
+Adaptado de ###http://help.pearsoncmg.com/sms4/help/pt/Content/acceptable_chars_help.html
