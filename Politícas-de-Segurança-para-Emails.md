@@ -37,4 +37,4 @@ Mantenha a segurança de sua conta! Observe as seguintes regras para nomes de lo
 
 
 ***
-Adaptado de ###http://help.pearsoncmg.com/sms4/help/pt/Content/acceptable_chars_help.html
+Adaptado de http://help.pearsoncmg.com/sms4/help/pt/Content/acceptable_chars_help.html
