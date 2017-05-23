@@ -1,5 +1,5 @@
 
-### Sprint1: Definição de modelos e ferramentas para o processo de desenvolvimento
+### Sprint1: Definição de modelos e ferramentas para o processo de desenvolvimento (25 PTS)
 
 **Cronograma:**
 
@@ -11,7 +11,7 @@
 
 ***
 
-### Sprint2: Cadastro de Usuário e Autenticação
+### Sprint2: Cadastro de Usuário e Autenticação (105 PTS - HORAS: X)
 
 **Cronograma:**
 
