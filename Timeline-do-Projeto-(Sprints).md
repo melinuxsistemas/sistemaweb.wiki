@@ -12,4 +12,4 @@
 **Cronograma:**
 `Inicio:    01/05/2017`
 `Previsão:  15/05/2017`
-`Conclusão: 23/05/2017 - **Atraso: 6 dias úteis**`
+`Conclusão: 23/05/2017 - Atraso: 6 dias úteis`
