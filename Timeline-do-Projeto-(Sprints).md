@@ -8,6 +8,9 @@
 `Conclusão: 28/04/2017`
 
 
+
+***
+
 ### Sprint2: Cadastro de Usuário e Autenticação
 
 **Cronograma:**
