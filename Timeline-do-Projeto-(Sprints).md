@@ -6,7 +6,10 @@
 `Previsão:  28/04/2017`
 `Conclusão: 28/04/2017`
 
-
 ***
 
-### Sprint2: 
+### Sprint2: Cadastro de Usuário e Autenticação
+**Cronograma:**
+`Inicio:    01/05/2017`
+`Previsão:  15/05/2017`
+`Conclusão: 23/05/2017 - **Atraso: 6 dias úteis**`
