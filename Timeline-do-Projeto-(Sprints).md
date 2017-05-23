@@ -7,6 +7,7 @@
 `Previsão:  28/04/2017`
 `Conclusão: 28/04/2017`
 
+
 ### Sprint2: Cadastro de Usuário e Autenticação
 
 **Cronograma:**
@@ -21,5 +22,6 @@ O sprint realizado teve seu cronograma atrasado em seis dias úteis em função 
 * A equipe nem sempre pode estar alocado integralmente ao projeto. Pelo menos 2 ou 3 dias com trabalho concorrente.
 
 
-** Qualidade de Código **
+**Qualidade de Código**
+
 ![SONARREPORT_2017-05-23](https://lh6.googleusercontent.com/5vtKUypcKXYJY08668Cc8QWfdcf-CRiYuxooXt6BfXdzF49yi55zXpzaspwuGh0878QbIqPL-dnR58M=w1366-h659)
