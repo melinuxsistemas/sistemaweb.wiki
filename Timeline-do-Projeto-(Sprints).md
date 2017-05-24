@@ -1,6 +1,7 @@
 ### Sprint1: Definição de modelos e ferramentas para o processo de desenvolvimento (25 PTS)
 
 **Descrição:**
+
 Configuração de repositório de código para controle de versão e integração continua. Definir configurações locais de cada desenvolvedor para padronizar o ambiente de desenvolvimento. Criação da estrutura base do projeto seguindo padrões estabelecidos pelo próprio frameworks e boas práticas.
 
 **Cronograma:**
