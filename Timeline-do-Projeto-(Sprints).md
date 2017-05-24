@@ -12,7 +12,7 @@ Configuração de repositório de código para controle de versão e integraçã
 
 ***
 
-### Sprint2: Cadastro de Usuário e Autenticação (105 PTS - HORAS: X)
+### Sprint2: Cadastro de Usuário e Autenticação (149 PTS - HORAS: X)
 
 **Descrição:**
 
