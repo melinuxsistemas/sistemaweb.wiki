@@ -1,5 +1,7 @@
-
 ### Sprint1: Definição de modelos e ferramentas para o processo de desenvolvimento (25 PTS)
+
+**Descrição:**
+Configuração de repositório de código para controle de versão e integração continua. Definir configurações locais de cada desenvolvedor para padronizar o ambiente de desenvolvimento. Criação da estrutura base do projeto seguindo padrões estabelecidos pelo próprio frameworks e boas práticas.
 
 **Cronograma:**
 
@@ -7,11 +9,13 @@
 `Previsão:  28/04/2017`
 `Conclusão: 28/04/2017`
 
-
-
 ***
 
 ### Sprint2: Cadastro de Usuário e Autenticação (105 PTS - HORAS: X)
+
+**Descrição:**
+
+Cadastrar um usuário no site da plataforma. Criar função para o usuário se autenticar (logar). Pesquisar e adaptar um modelo de interface existente para o projeto. Criar configuração para gerenciar a execução dos trabalhos feitos por cada desenvolvedor de forma prática e ágil.
 
 **Cronograma:**
 
