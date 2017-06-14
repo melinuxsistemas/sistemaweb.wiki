@@ -32,7 +32,7 @@ O sprint realizado teve seu cronograma atrasado em seis dias úteis em função 
 
 **Qualidade de Código**
 
-![SONARREPORT_2017-05-23](https://lh6.googleusercontent.com/5vtKUypcKXYJY08668Cc8QWfdcf-CRiYuxooXt6BfXdzF49yi55zXpzaspwuGh0878QbIqPL-dnR58M=w1366-h659)
+![SONARREPORT_2017-05-23](https://drive.google.com/file/d/0B6Xjj4gLLL1ecFVVWjU3b0IyZ1k/view)
 
 ### Sprint3: Ativar conta de usuário e gerenciamento de senhas (X PTS - X HORAS)
 
