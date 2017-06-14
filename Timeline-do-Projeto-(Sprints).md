@@ -33,3 +33,26 @@ O sprint realizado teve seu cronograma atrasado em seis dias úteis em função 
 **Qualidade de Código**
 
 ![SONARREPORT_2017-05-23](https://lh6.googleusercontent.com/5vtKUypcKXYJY08668Cc8QWfdcf-CRiYuxooXt6BfXdzF49yi55zXpzaspwuGh0878QbIqPL-dnR58M=w1366-h659)
+
+### Sprint3: Ativar conta de usuário e gerenciamento de senhas (X PTS - X HORAS)
+
+**Descrição:**
+
+Após o cadastro do usuário o sistema deve enviar um email para endereço de email informado para garantirmos a segurança e propriedade do email informado. O código gerado deve ser único e possui validade de 24 horas após a sua criação, o usuário pode solicitar um novo código caso não consiga ativar sua conta no período estipulado. Adicionalmente a essa funcionalidade é preciso implementar os controles de senhas de acesso ao sistema, devendo permitir que o usuário troque sua senha e recupera-la em caso de perda.
+
+**Cronograma:**
+
+`Inicio:    23/05/2017`
+`Previsão:  05/06/2017`
+`Conclusão: __/__/____ - Atraso: x dias úteis`
+
+O sprint realizado teve seu cronograma atrasado em x dias úteis em função de problemas como:
+* A equipe ainda está se adaptando ao modo de trabalho, praticas e tecnologias e isso evidentemente ainda consome um tempo adicional.
+* Como testar as funcionalidades desenvolvidas consome tanto tempo quando desenvolvê-las, separamos os testes em tarefas especificas para facilitar a criação, organização e gerenciamento dos testes. Contudo a quantidade de funcionalidades escaladas foram um pouco além da capacidade de execução considerando que tivemos alguns impeditivos não previstos e que levaram mais tempo do que o imaginado para resolvê-los.
+* A entrada de um novo integrante à equipe também exigiu uma quantidade de horas adicionais para ambientar e integra-lo às demais tarefas do projeto.
+* Inicialmente a troca da senha não estava prevista no projeto, mas por equivoco na leitura ela foi iniciada e então à incluímos ao sprint mesmo após o seu início.
+* A forma como erros no sistema eram notificadas precisou ser ajustadas para padronizar erros de front-end e back-end, bem como permitir a notificação de múltiplos erros.
+* Foi necessário readequar os arquivos de formulários utilizando abstração de campos comuns a múltiplos formulários evitando assim a reescrita de campos já definidos.
+* Uma das tarefas de ambientação do novo integrante ao projeto foi a criação de testes dos formulários que ainda não possuíam qualquer teste implementado. Em função disso caímos em um outro problema também que consumiu um tempo significativo mas que agora permitirá que o formulários sejam testados usando classes abstratas evitando redundância de código desnecessariamente.
+* Numa proporção bem menor comparado ao sprint anterior, a equipe nem sempre pode estar alocado integralmente ao projeto mas nesse sprint essa interferência teve menor ocorrência. Adicionalmente a essas questões foi necessário que parte da equipe estivesse ausente em momentos pontuais. Diego participou de um evento do SEBRAE em vitória (Virada Empreendedora - 08/06/2017), César precisou resolver questões do micro empreendedor individual (13/06/2017)
+
