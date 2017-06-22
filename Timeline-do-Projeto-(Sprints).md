@@ -34,6 +34,7 @@ O sprint realizado teve seu cronograma atrasado em seis dias úteis em função 
 
 ![SONARREPORT_2017-05-23](https://lh6.googleusercontent.com/xG1TA56wWN3V8I_OSkxot1t4s7c0-v1fPlMWX_fophmA2zc_Pdfn0qboKFrDoHPKyMVrMEkQ2cCZlJ0=w1366-h659)
 
+***
 ### Sprint3: Ativar conta de usuário e gerenciamento de senhas (X PTS - X HORAS)
 
 **Descrição:**
