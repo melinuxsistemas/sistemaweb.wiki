@@ -1,3 +1,6 @@
+## Política de Gestão e Planejamento
+## Política de Segurança
+
 ## Política de Segurança para Emails
 
 Mantenha a segurança de sua conta! Observe as seguintes regras para nomes de login, senhas e endereços de email.
