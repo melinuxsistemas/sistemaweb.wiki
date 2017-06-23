@@ -14,18 +14,19 @@ Com base nesse raciocínio se faz necessário garantir uma avaliação fria e pa
 
 ## Política de Segurança
 
-## Política de Segurança para Emails
+### Política de Segurança para Emails
 
+
+**Regras para nomes de login e senhas**
 Mantenha a segurança de sua conta! Observe as seguintes regras para nomes de login, senhas e endereços de email.
 
-### Regras para nomes de login e senhas
 
     * Seu nome de login deve conter de 4 a 64 caracteres.
     * Sua senha deve conter no mínimo 8 caracteres (até 32) com pelo menos um número e uma letra.
     * Evite senhas como data de nascimento e não utilize palavras comuns que constem no dicionário.
     * Seu nome de usuário e sua senha devem ser diferentes.
 
-### Senhas: complique a sua senha!
+**Senhas: complique a sua senha!**
 
     Eis algumas sugestões para que a sua senha seja mais segura:
 
@@ -33,7 +34,7 @@ Mantenha a segurança de sua conta! Observe as seguintes regras para nomes de lo
     * Crie uma frase em vez de apenas uma palavra, por exemplo: `MinhaNota100`.
     * Use uma grafia diferente, como a utilizada em mensagens de texto, como: `aki` em vez de aqui.
 
-### Caracteres que podem ser usados
+**Caracteres que podem ser usados**
 
     Você pode utilizar todos estes caracteres em nomes de login, senhas e endereços de email:
 
@@ -43,7 +44,7 @@ Mantenha a segurança de sua conta! Observe as seguintes regras para nomes de lo
     * Senhas podem conter outros caracteres como `!#$%&*()`.
 
 
-### Caracteres que não podem ser usados
+**Caracteres que não podem ser usados**
 
     Em nomes de login, senhas e endereços de email, não use:
 
