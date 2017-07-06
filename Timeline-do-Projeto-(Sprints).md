@@ -45,9 +45,11 @@ Após o cadastro do usuário o sistema deve enviar um email para endereço de em
 
 `Inicio:    23/05/2017`
 `Previsão:  05/06/2017`
-`Conclusão: __/__/____ - Atraso: x dias úteis`
+`Conclusão: 06/07/2017 - Atraso: 23 dias úteis`
+`Horas Prevista: 549 - Horas Executada (Estimativa): 444 - Horas Perdidas: 150`
 
-O sprint realizado teve seu cronograma atrasado em x dias úteis em função de problemas como:
+
+O sprint realizado teve seu cronograma atrasado em 23 dias úteis em função de problemas como:
 * A equipe ainda está se adaptando ao modo de trabalho, praticas e tecnologias e isso evidentemente ainda consome um tempo adicional.
 * Como testar as funcionalidades desenvolvidas consome tanto tempo quando desenvolvê-las, separamos os testes em tarefas especificas para facilitar a criação, organização e gerenciamento dos testes. Contudo a quantidade de funcionalidades escaladas foram um pouco além da capacidade de execução considerando que tivemos alguns impeditivos não previstos e que levaram mais tempo do que o imaginado para resolvê-los.
 * A entrada de um novo integrante à equipe também exigiu uma quantidade de horas adicionais para ambientar e integra-lo às demais tarefas do projeto.
@@ -57,5 +59,5 @@ O sprint realizado teve seu cronograma atrasado em x dias úteis em função de 
 * Uma das tarefas de ambientação do novo integrante ao projeto foi a criação de testes dos formulários que ainda não possuíam qualquer teste implementado. Em função disso caímos em um outro problema também que consumiu um tempo significativo mas que agora permitirá que o formulários sejam testados usando classes abstratas evitando redundância de código desnecessariamente.
 * Numa proporção bem menor comparado ao sprint anterior, a equipe nem sempre pode estar alocado integralmente ao projeto mas nesse sprint essa interferência teve menor ocorrência. Adicionalmente a essas questões foi necessário que parte da equipe estivesse ausente em momentos pontuais. Diego participou de um evento do SEBRAE em vitória (Virada Empreendedora - 08/06/2017), César precisou resolver questões do micro empreendedor individual (13/06/2017) e não pode vir em função de paralisação em Guarapari (16/06/2017). Nos dias 19, 20 Diego precisou dividir seu horário de trabalho para desenvolver o projeto da Digitar, e no dia 21/06/2017 precisou estar ausente para um reunião na referida empresa.
 Com suas tarefas entregues César aproveitou o tempo em que elas estão sob revisão para desenvolver um problema do Melinux para que o mesmo possa utilizar o compilador Harbor.
-* Validar as entregas também consumiram bem mais tempo além do planejado. Tarefas cujo descrição não é extremamente clara abre espaço para implementações fora dos padrões sintáticos, estruturais e de boas práticas. Inúmeros casos de uniformidade foram observados nesse sprint e adequá-los também consumiu um tempo fora do previsto. 
-
+* Problemas com o compilador Harbor para o sistema antiga comprometeu o tempo total de César até dia 07/07/2017. No dia 03/07 Diego e Helder estiveram em um cliente na parte da tarde. Diego precisou dividir sua atenção com o projeto do TCC do dia 28/06 ao dia 04/07.
+* Validar as entregas consumiu bem mais tempo além do planejado. Tarefas cujo descrição não é extremamente clara abre espaço para implementações fora dos padrões sintáticos, estruturais e de boas práticas. Inúmeros casos de uniformidade foram observados nesse sprint e adequá-los também consumiu um tempo fora do previsto. 
