@@ -46,7 +46,7 @@ Após o cadastro do usuário o sistema deve enviar um email para endereço de em
 `Inicio:    23/05/2017`
 `Previsão:  05/06/2017`
 `Conclusão: 06/07/2017 - Atraso: 23 dias úteis`
-`Horas Prevista: 549 - Horas Executada (Estimativa): 444 - Horas Perdidas: 150`
+`Horas Prevista: 549 - Horas Executada (Estimativa): 444 - Horas Perdidas: 150 (25,25%)`
 
 
 O sprint realizado teve seu cronograma atrasado em 23 dias úteis em função de problemas como:
