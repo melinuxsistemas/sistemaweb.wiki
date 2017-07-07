@@ -1,6 +1,6 @@
 ### Histórico do Projeto
 
-**[Sprint 1 - Definição de modelos e ferramentas para o processo de desenvolvimento<br>(25 PTS - HORAS: 00:00:00)](https://github.com/melinuxsistemas/sistemaweb/wiki/Timeline-do-Projeto-(Sprints))**
+[Sprint 1 - Definição de modelos e ferramentas para o processo de desenvolvimento<br>(25 PTS - HORAS: 00:00:00)](https://github.com/melinuxsistemas/sistemaweb/wiki/Timeline-do-Projeto-(Sprints))
 
 `Inicio: 28/03/2017 - Previsão: 28/04/2017
 Conclusão: 28/04/2017 - Atraso: 0 Dias úteis`
