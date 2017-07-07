@@ -10,11 +10,11 @@ Conclusão: 28/04/2017 - Atraso: 0 Dias úteis`
 `Inicio: 01/05/2017 Previsão: 15/05/2017
 Conclusão: 23/05/2017 - Atraso: 6 dias úteis`
 
-[Sprint 3 - Ativar conta de usuário e gerenciamento de senhas<br>(162 PTS - HORAS: 152:51:53)](https://github.com/melinuxsistemas/sistemaweb/wiki/Timeline-do-Projeto-(Sprints))
+`[Sprint 3 - Ativar conta de usuário e gerenciamento de senhas<br>(162 PTS - HORAS: 152:51:53)](https://github.com/melinuxsistemas/sistemaweb/wiki/Timeline-do-Projeto-(Sprints))`
 
-`Inicio: 23/05/2017 - Previsão: 05/06/2017
+Inicio: 23/05/2017 - Previsão: 05/06/2017
 Conclusão: 06/07/2017 - Atraso: 23 dias úteis 
-Horas Prevista: 549 - Horas Executada (Estimativa): 444 - Horas Perdidas: 150 (25,25%)`
+Horas Prevista: 549 - Horas Executada (Estimativa): 444 - Horas Perdidas: 150 (25,25%)
 
 
 [Sprint 4 - Criação de testes funcionais do modulo usuário e Documentação.<br>(31.5 PTS - HORAS: 02:14:15)](https://github.com/melinuxsistemas/sistemaweb/wiki/Timeline-do-Projeto-(Sprints))
